@@ -1,0 +1,23 @@
+trials n            = 419
+kept at 70%         = 294
+correct among kept  = 159
+agreement           = 54.0816  ->  54.1
+paper Table S11     = 53.7
+
+boundary score      = np.float64(0.4837060706833634)
+exact ties          = 6
+just below boundary = index 216, score np.float64(0.48370607068336335)
+score spread        = 5.551e-17
+tasks in the group  = ['T3']
+
+boundary group (index, task, validity, success_score, label, judge, correct):
+   183 T3 validity=2 q=0.92 label=True judge=True correct=True
+   185 T3 validity=2 q=0.92 label=True judge=True correct=True
+   192 T3 validity=2 q=0.92 label=True judge=True correct=True
+   193 T3 validity=2 q=0.92 label=False judge=True correct=False
+   199 T3 validity=2 q=0.92 label=True judge=True correct=True
+   222 T3 validity=2 q=0.92 label=True judge=True correct=True
+   216 T3 validity=2 q=0.08 label=True judge=False correct=False
+
+same count, one tied row swapped for the row just below:
+  correct = 158 -> 53.7415  ->  53.7
